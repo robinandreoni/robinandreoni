@@ -34,6 +34,7 @@ Sviluppatore software e ideatore dell'ecosistema **Tortuga Italia**. Mi dedico a
 | **🎵 [TortugaMusic](https://github.com/robinandreoni/TortugaMusic)** | Android (APK) & PC (Web) | Suite audio cross-platform con APK Android nativo e server locale PC. |
 | **📺 TortugaTV Standalone** | Web / Desktop / Python | Media server e suite di streaming locale per gestione e fruizione contenuti. |
 | **🎙️ [TortuTrascrittore](https://github.com/robinandreoni/TortuTrascrittore)** | Desktop (.NET 8 WPF) / AI | Strumento di trascrizione vocale offline ad alta precisione con OpenAI Whisper. |
+| **🚀 [RobinTrader GOLD](https://github.com/robinandreoni/RobinTrader-GOLD)** | Windows / PowerShell / AI | Flotta modulare a 6 bot per trading AI automatizzato su AI4Trade con trailing stop dinamico e protezione Guardian. |
 | **🌐 Tortuga Italia** | Web | Portale ufficiale e hub centrale dei servizi e prodotti software Tortuga. |
 
 ---
