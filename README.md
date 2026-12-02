@@ -35,6 +35,7 @@ Sviluppatore software e ideatore dell'ecosistema **Tortuga Italia**. Mi dedico a
 | **📺 TortugaTV Standalone** | Web / Desktop / Python | Media server e suite di streaming locale per gestione e fruizione contenuti. |
 | **🎙️ [TortuTrascrittore](https://github.com/robinandreoni/TortuTrascrittore)** | Desktop (.NET 8 WPF) / AI | Strumento di trascrizione vocale offline ad alta precisione con OpenAI Whisper. |
 | **🚀 [RobinTrader GOLD](https://github.com/robinandreoni/RobinTrader-GOLD)** | Windows / PowerShell / AI | Flotta modulare a 6 bot per trading AI automatizzato su AI4Trade con trailing stop dinamico e protezione Guardian. |
+| **🪰 [LaMosca-Codec-Lab](https://github.com/robinandreoni/LaMosca-Codec-Lab)** | Python / PyTorch / Research | Archivio aperto di ricerca onesta sui codec neurali e a dizionario (18 esperimenti, giudice BD-Rate, prototipi bit-exact) — *Robin Andreoni & Neon Gemini*. |
 | **🌐 Tortuga Italia** | Web | Portale ufficiale e hub centrale dei servizi e prodotti software Tortuga. |
 
 ---
